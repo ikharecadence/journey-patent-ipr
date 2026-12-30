@@ -1,4 +1,4 @@
-# US10471461B2 — Liquid Dispensing Module
+# US10471461B2: Liquid Dispensing Module
 
 * **Patent Number:** `US10471461B2`
 * **Application Number:** `US15/902,985`
@@ -9,4 +9,4 @@
 
 ### Technical & Legal Takeaway
 * **Focus:** Precision fluid-dispensing actuator and resilient nozzle seal design for clean shutoff without dripping.
-* **Legal Status Lesson:** Note that this patent shows **"Expired - Fee Related"** on Google Patents—a real-world reminder of Episode 1's rule: *always check renewal/maintenance fees before asserting infringement!*
+* **Legal Status Lesson:** Note that this patent shows **"Expired, Fee Related"** on Google Patents a real-world reminder of Episode 1's rule: *always check renewal/maintenance fees before asserting infringement!*
