@@ -1,4 +1,4 @@
-# EP2919949B1: Adaptive Robotic Gripper
+# Adaptive Robotic Gripper
 
 * **Patent Number:** `EP2919949B1`
 * **Application Number:** `EP13799155.0A`
