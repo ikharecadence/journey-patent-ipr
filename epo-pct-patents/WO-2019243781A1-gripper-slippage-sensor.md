@@ -1,4 +1,4 @@
-# WO2019243781A1: Robot Gripper Comprising a Slippage Sensor
+# Robot Gripper Comprising a Slippage Sensor
 
 * **Publication Number:** `WO2019243781A1`
 * **PCT Application Number:** `PCT/GB2019/051653`
