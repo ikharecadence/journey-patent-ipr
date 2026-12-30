@@ -1,10 +1,10 @@
-# US10471461B2: Liquid Dispensing Module
+# Liquid Dispensing Module
 
 * **Patent Number:** `US10471461B2`
 * **Application Number:** `US15/902,985`
 * **Assignee:** Nordson Corporation
 * **Filing Date:** 22 Feb 2018 | **Grant Date:** 12 Nov 2019
-* **Source Link:** [View & Download PDF on Google Patents](https://google.com)
+* **Source Link:** [View & Download PDF on Google Patents](https://patents.google.com/patent/US10471461B2/en?oq=US10471461B2)
 * **Local PDF:** [Open Complete Specification PDF](./US-10471461B2-complete-spec.pdf)
 
 ### Technical & Legal Takeaway:
