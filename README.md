@@ -39,3 +39,5 @@ Hi! This is my structured study repository documenting Indian and US patent spec
 | **Form 18** | Request for Examination (RFE) | Must be filed within **31 months** (under amended rules) from priority date; without Form 18, the Patent Office never examines the file. |
 | **Form 26** | Power of Attorney (PA / GPA) | Authorizes a patent firm (like **StratJuris**) to act before the Indian Patent Office on the client's behalf. |
 | **Form 27** | Statement of Working of Patent | Filed periodically after grant to declare whether the patented invention is being commercially worked in India. |
+
+Journey to Patents & IPR, Ishan A Khare
