@@ -9,4 +9,4 @@
 
 ### Technical & Legal Takeaway
 * **Focus:** Updating kinematic models and transferring working programs between uncalibrated robot arms using closed-chain joint positions.
-* **USPTO Form Note:** Uses an **IDS (Information Disclosure Statement)** the US equivalent of India's Form 3—to disclose all known prior art (98 patent citations listed).
+* **USPTO Form Note:** Uses an **IDS (Information Disclosure Statement)** the US equivalent of India's Form 3, to disclose all known prior art (98 patent citations listed).
