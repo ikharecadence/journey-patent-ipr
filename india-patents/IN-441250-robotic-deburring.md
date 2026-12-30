@@ -1,9 +1,9 @@
-# IN 441250: Robotic System for De-burring Workpieces
+# Robotic System for De-burring Workpieces
 
 * **Patent Number:** `441250`
 * **Application Number:** `201721026348`
 * **Inventors:** Chiddarwar Shital, Bhute Rohini Yadavrao, et al.
-* **Source Links:** [View on PatentAssist India](https://patentassist.ai) | [Search on IP India InPASS](https://ipindia.gov.in)
+* **Official Registry:** [IP India Public Search (InPASS)](https://ipindia.gov.in) *(Search by Patent No. `as per the aforementioned details`)*
 * **Local PDF:** [Open Complete Specification PDF](./IN-441250-complete-spec.pdf)
 
 ### Technical & Legal Takeaway:
