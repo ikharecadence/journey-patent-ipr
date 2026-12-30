@@ -4,7 +4,7 @@
 * **Application Number:** `EP18753613.1A`
 * **Assignee:** Teledyne FLIR Commercial Systems Inc.
 * **Status:** Active Granted European Patent (`B1`) | **IPC:** `B25J 15/00`
-* **Source Link:** [View on Google Patents](https://google.com)
+* **Source Link:** [View on Google Patents](https://patents.google.com/patent/EP3582935B1/en?oq=EP3582935B1)
 * **Local PDF:** [Open Complete Specification PDF](./EP-3582935B1-complete-spec.pdf)
 
 ### Technical & Legal Takeaway
