@@ -1,4 +1,4 @@
-# IN 463005: Air Freshener Dispensing Unit with a Rotatable Panel
+# IN 463005: Air Freshener Dispensing Unit With A Turbulence Creating Mechanism
 
 * **Patent Number:** `463005`
 * **Application Number:** `2401/DEL/2014`
