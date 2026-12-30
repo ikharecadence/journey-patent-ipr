@@ -4,7 +4,7 @@ Hi, this is my structured, hands-on patent study repository covering **12 real p
 
 Built ahead of my internship role at a law firm, as a robotics & automation engineer, in a fresh techno-legal experience.
 
-## 🇮🇳 Indian Granted Patents (`india-patents/`)
+### 🇮🇳 Indian Granted Patents (`india-patents/`)
 *Verified via [IP India Public Search (InPASS)](https://ipindia.gov.in)*
 
 | # | Patent No. | Application No. | Title | Study Notes | Complete Spec PDF |
@@ -14,7 +14,7 @@ Built ahead of my internship role at a law firm, as a robotics & automation engi
 | 3 | **441250** | `201721026348` | Robotic System for De-burring Workpieces | [View Notes](./india-patents/IN-441250-robotic-deburring.md) | [View PDF](./india-patents/IN-441250-complete-spec.pdf) |
 | 4 | **463005** | `2401/DEL/2014` | Air Freshener Dispensing Unit with a Rotatable Panel (Dabur India) | [View Notes](./india-patents/IN-463005-air-freshener-dispenser.md) | [View PDF](./india-patents/IN-463005-complete-spec.pdf) |
 
-## 🇺🇸 US Granted Patents (`us-patents/`)
+### 🇺🇸 US Granted Patents (`us-patents/`)
 *Verified via [Google Patents](https://google.com)*
 
 | # | Patent No. | Application No. | Title | Study Notes | Complete Spec PDF |
@@ -24,7 +24,7 @@ Built ahead of my internship role at a law firm, as a robotics & automation engi
 | 3 | **US10471461B2** | `US15/902,985` | Liquid Dispensing Module (Nordson Corp) | [View Notes](./us-patents/US-10471461B2-liquid-dispensing-module.md) | [View PDF](./us-patents/US-10471461B2-complete-spec.pdf) |
 | 4 | **US11813753B2** | `US17/249,085` | Collision Avoidance Motion Planning Method for Industrial Robot (Fanuc Corp) | [View Notes](./us-patents/US-11813753B2-collision-avoidance-motion.md) | [View PDF](./us-patents/US-11813753B2-complete-spec.pdf) |
 
-## 🇪🇺🌐 European (EPO) & International (PCT) Patents (`epo-pct-patents/`)
+### 🇪🇺🌐 European (EPO) & International (PCT) Patents (`epo-pct-patents/`)
 *Verified via [Google Patents](https://google.com) & [WIPO PATENTSCOPE](https://wipo.int)*
 
 | # | Patent / Pub No. | Application No. | Title | Study Notes | Complete Spec PDF |
@@ -34,7 +34,7 @@ Built ahead of my internship role at a law firm, as a robotics & automation engi
 | 3 | **WO2023117827A1** | `PCT/EP2022/086529` | Digital Process Twin System (Siemens AG) | [View Notes](./epo-pct-patents/WO-2023117827A1-digital-process-twin.md) | [View PDF](./epo-pct-patents/WO-2023117827A1-complete-spec.pdf) |
 | 4 | **WO2019243781A1** | `PCT/GB2019/051653` | Robot Gripper Comprising a Slippage Sensor | [View Notes](./epo-pct-patents/WO-2019243781A1-gripper-slippage-sensor.md) | [View PDF](./epo-pct-patents/WO-2019243781A1-complete-spec.pdf) |
 
-## 📋 Quick Reference: Essential Indian Patent Forms (The Patents Rules, 2003)
+### 📋 Quick Reference: Essential Indian Patent Forms (The Patents Rules, 2003)
 
 | Form | Purpose | When It Is Used |
 | :--- | :--- | :--- |
@@ -48,9 +48,9 @@ Built ahead of my internship role at a law firm, as a robotics & automation engi
 | **Form 26** | Power of Attorney (PA / GPA) | Authorizes the patent firm to act before the Indian Patent Office on the client's behalf. |
 | **Form 27** | Statement of Working of Patent | Filed periodically after grant to declare commercial working of the patent in India. |
 
-## 🌐 Cross-Jurisdiction Drafting Cheat Sheet
+### 🌐 Cross-Jurisdiction Drafting Cheat Sheet
 * **India (IPO):** Requires parenthetical reference numerals `(100)` in claims (Rule 13(4)); strictly scrutinizes software/algorithms under **Section 3(k)** and mere combinations under **Section 3(f)**.
 * **United States (USPTO):** Omits reference numerals in claims; allows broader functional language; requires an **IDS (Information Disclosure Statement)** for prior art.
 * **Europe (EPO) & PCT:** Requires **two-part claims** (*"characterized in that..."*) under Rule 43(1) EPC; PCT International Search Reports tag prior art as **`X`** (blocks alone), **`Y`** (blocks when combined), or **`A`** (background).
 
-Journey: Patents & IPR | Ishan A Khare | Focused Study {R&A}
+***Journey: Patents & IPR | Ishan A Khare | Focused Study {R&A}***
