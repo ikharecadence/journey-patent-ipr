@@ -3,7 +3,7 @@
 * **Patent Number:** `EP2919949B1`
 * **Application Number:** `EP13799155.0A`
 * **Status:** Active Granted European Patent (`B1`) | **IPC:** `B25J 15/00`
-* **Source Link:** [View on Google Patents](https://google.com)
+* **Source Link:** [View on Google Patents](https://patents.google.com/patent/EP2919949B1/en?oq=EP2919949B1)
 * **Local PDF:** [Open Complete Specification PDF](./EP-2919949B1-complete-spec.pdf)
 
 ### Technical & Legal Takeaway
