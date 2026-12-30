@@ -1,9 +1,9 @@
-# IN 463005: Air Freshener Dispensing Unit With A Turbulence Creating Mechanism
+# Air Freshener Dispensing Unit With A Turbulence Creating Mechanism
 
 * **Patent Number:** `463005`
 * **Application Number:** `2401/DEL/2014`
 * **Applicant:** Dabur India Limited
-* **Source Links:** [View on PatentAssist India](https://patentassist.ai) | [Search on IP India InPASS](https://ipindia.gov.in)
+* **Official Registry:** [IP India Public Search (InPASS)](https://ipindia.gov.in) *(Search by Patent No. `as per the aforementioned details`)*
 * **Local PDF:** [Open Complete Specification PDF](./IN-463005-complete-spec.pdf)
 
 ### Technical & Legal Takeaway:
