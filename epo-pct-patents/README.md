@@ -1,4 +1,4 @@
-# 🇪🇺🌐 European (EPO) & International (PCT) Patents
+# 🇪🇺🌐 European (EPO) & International (PCT) Granted Patents
 
 A focused collection of **European Granted Patents (`EP B1`)** and **WIPO PCT Publications (`WO A1`)** covering robotic grippers, tactile slippage sensors, and industrial digital twins.
 
