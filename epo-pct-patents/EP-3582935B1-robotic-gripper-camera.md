@@ -1,4 +1,4 @@
-# EP3582935B1: Robotic Gripper Camera
+# Robotic Gripper Camera
 
 * **Patent Number:** `EP3582935B1`
 * **Application Number:** `EP18753613.1A`
