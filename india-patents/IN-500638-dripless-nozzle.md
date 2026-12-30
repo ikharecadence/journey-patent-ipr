@@ -1,10 +1,10 @@
-# IN 500638: Dripless Liquid Dispensing Nozzle Assembly
+# Dripless Liquid Dispensing Nozzle Assembly
 
 * **Patent Number:** `500638`
 * **Application Number:** `201721021333`
 * **Applicant:** Mahindra & Mahindra Limited
 * **Filing Date:** 19 Jun 2017 | **Grant Date:** 18 Jan 2024
-* **Source Links:** [View on PatentAssist India](https://patentassist.ai) | [Search on IP India InPASS](https://ipindia.gov.in)
+* **Official Registry:** [IP India Public Search (InPASS)](https://ipindia.gov.in) *(Search by Patent No. `as per the aforementioned details`)*
 * **Local PDF:** [Open Complete Specification PDF](./IN-500638-complete-spec.pdf)
 
 ### Technical & Legal Takeaway:
