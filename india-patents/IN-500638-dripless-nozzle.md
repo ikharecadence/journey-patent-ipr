@@ -9,7 +9,7 @@
 
 ### Technical & Legal Takeaway:
 * **Technical Hook:** Uses a **PLC** to selectively actuate a pneumatic cylinder ram with a conical stopper inside a hollow nozzle body to prevent dripping when the pump turns off.
-* **Drafting Rule (Rule 13(4)):** Every structural part in Claim 1 includes reference numerals in parentheses—e.g., `nozzle assembly (100)`, `hollow body (108)`, `conical stopper (112)`.
+* **Drafting Rule (Rule 13(4)):** Every structural part in Claim 1 includes reference numerals in parentheses, e.g. `nozzle assembly (100)`, `hollow body (108)`, `conical stopper (112)`.
 
 ### Key Forms Associated with This File:
 * **Form 1 & Form 2:** Filed on `19 Jun 2017` as a Complete Specification.
