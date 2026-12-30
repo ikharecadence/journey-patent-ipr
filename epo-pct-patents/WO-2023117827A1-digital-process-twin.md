@@ -1,10 +1,10 @@
-# WO2023117827A1 — Method of Operation of a Process Plant, Soft Sensor and Digital Process Twin System
+# Method of Operation of a Process Plant, Soft Sensor and Digital Process Twin System
 
 * **Publication Number:** `WO2023117827A1`
 * **PCT Application Number:** `PCT/EP2022/086529`
 * **Applicant:** Siemens Aktiengesellschaft
 * **Status:** WIPO PCT Publication
-* **Source Link:** [View on Google Patents](https://google.com)
+* **Source Link:** [View on Google Patents](https://patents.google.com/patent/WO2019243781A1/en?oq=WO2019243781A1)
 * **Local PDF:** [Open Complete Specification PDF](./WO-2023117827A1-complete-spec.pdf)
 
 ### Technical & Legal Takeaway
