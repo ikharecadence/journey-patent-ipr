@@ -7,6 +7,6 @@
 * **Source Link:** [View & Download PDF on Google Patents](https://google.com)
 * **Local PDF:** [Open Complete Specification PDF](./US-10471461B2-complete-spec.pdf)
 
-### Technical & Legal Takeaway
+### Technical & Legal Takeaway:
 * **Focus:** Precision fluid-dispensing actuator and resilient nozzle seal design for clean shutoff without dripping.
-* **Legal Status Lesson:** Note that this patent shows **"Expired, Fee Related"** on Google Patents a real-world reminder of Episode 1's rule: *always check renewal/maintenance fees before asserting infringement!*
+* **Legal Status Lesson:** This patent shows **"Expired, Fee Related"** on Google Patents, being a real-world reminder of a rule: *always check renewal/maintenance fees before asserting infringement!*
