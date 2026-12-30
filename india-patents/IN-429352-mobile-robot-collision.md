@@ -1,10 +1,10 @@
-# IN 429352: A System for Detecting Collision in a Mobile Robot
+# A System for Detecting Collision in a Mobile Robot
 
 * **Patent Number:** `429352`
 * **Application Number:** `202121029230`
 * **Applicant:** Shri Ramdeobaba College of Engineering and Management, Nagpur
 * **Filing Date:** 29 Jun 2021 | **Grant Date:** 19 Apr 2023
-* **Source Links:** [View on PatentAssist India](https://patentassist.ai) | [Search on IP India InPASS](https://ipindia.gov.in)
+* **Official Registry:** [IP India Public Search (InPASS)](https://ipindia.gov.in) *(Search by Patent No. `as per the aforementioned details`)*
 * **Local PDF:** [Open Complete Specification PDF](./IN-429352-complete-spec.pdf)
 
 ### Technical & Legal Takeaway:
