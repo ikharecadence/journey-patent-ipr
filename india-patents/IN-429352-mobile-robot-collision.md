@@ -12,4 +12,4 @@
 * **Legal Hook (Section 3(f)):** Multi-sensor robotics patents must overcome **Section 3(f)** (mere arrangement of known devices) by proving interdependent operation toward a unified technical result.
 
 ### Key Forms Associated with This File
-* **Form 9 (Early Publication):** Notice it was published on `20 Aug 2021,` less than 2 months after filing on `29 Jun 2021.` A classic example of accelerated prosecution via Form 9 + Form 18A (expedited examination for educational institutions).
+* **Form 9 (Early Publication):** Notice it was published on `20 Aug 2021`, less than 2 months after filing on `29 Jun 2021`. A classic example of accelerated prosecution via Form 9 + Form 18A (expedited examination for educational institutions).
