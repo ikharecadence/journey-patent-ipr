@@ -1,9 +1,9 @@
-# US11389959B2: Robot System (Torque & Cooperative Control)
+# Robot System (Torque & Cooperative Control)
 
 * **Patent Number:** `US11389959B2`
 * **Application Number:** `US16/856,548`
 * **Grant Date:** 19 Jul 2022
-* **Source Link:** [View & Download PDF on Google Patents](https://google.com)
+* **Source Link:** [View & Download PDF on Google Patents](https://patents.google.com/patent/US11389959B2/en?oq=US11389959B2)
 * **Local PDF:** [Open Complete Specification PDF](./US-11389959B2-complete-spec.pdf)
 
 ### Technical & Legal Takeaway:
