@@ -1,6 +1,6 @@
 # 🇪🇺🌐 European (EPO) & International (PCT) Granted Patents
 
-A focused collection of **European Granted Patents (`EP B1`)** and **WIPO PCT Publications (`WO A1`)** covering robotic grippers, tactile slippage sensors, and industrial digital twins.
+My focused collection of **European Granted Patents (`EP B1`)** and **WIPO PCT Publications (`WO A1`)** covering robotic grippers, tactile slippage sensors, and industrial digital twins.
 
 * **What I'm practicing here:**
   * **EPO Two-Part Claims (Rule 43(1) EPC):** Separating known prior art (*"comprising..."*) from the novel technical feature (*"characterized in that..."*).
