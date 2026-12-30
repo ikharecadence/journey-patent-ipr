@@ -26,7 +26,23 @@ Hi! This is my structured study repository documenting Indian and US patent spec
 
 ---
 
-## 📋 Quick Reference: Essential Indian Patent Forms (The Patents Rules, 2003)
+## 🇪🇺🌐 European (EPO) & International (PCT) Patents (`epo-pct-patents/`)
+
+| # | Patent / Pub No. | Application No. | Title | Study Notes | Complete Spec PDF |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **EP3115165B1** | `EP16178431.4` | Industrial Robot & Collision Control (Fanuc) | [View Notes](./epo-pct-patents/EP-3115165B1-industrial-robot-collision.md) | [View PDF](./epo-pct-patents/EP-3115165B1-complete-spec.pdf) |
+| 2 | **EP3590665B1** | `EP18181353.7` | Gripping Device with Force Sensor (Schunk) | [View Notes](./epo-pct-patents/EP-3590665B1-gripping-device-force-sensor.md) | [View PDF](./epo-pct-patents/EP-3590665B1-complete-spec.pdf) |
+| 3 | **WO2021165291A1** | `PCT/EP2021/053754` | Digital Twin Automation Cell Control (Siemens) | [View Notes](./epo-pct-patents/WO-2021165291A1-digital-twin-robotic-cell.md) | [View PDF](./epo-pct-patents/WO-2021165291A1-complete-spec.pdf) |
+| 4 | **WO2020144219A1** | `PCT/EP2020/050256` | Automated Fragrance Dispensing Apparatus (Givaudan) | [View Notes](./epo-pct-patents/WO-2020144219A1-automated-liquid-dispensing.md) | [View PDF](./epo-pct-patents/WO-2020144219A1-complete-spec.pdf) |
+
+### 🌐 Quick Reference: Essential EPO & PCT Prosecution Terms
+* **Two-Part Claim (`characterized in that`):** Mandatory in EPO claims—the *preamble* states what is already known in prior art, and the *characterizing portion* defines the exact novel contribution.
+* **PCT ISR (International Search Report):** Issued by the International Searching Authority (ISA—such as the Indian Patent Office or EPO) listing prior art tagged as **`X`** (destroys novelty/inventive step alone), **`Y`** (destroys inventive step when combined), or **`A`** (general background state of the art).
+* **30 / 31-Month National Phase Deadline:** The critical deadline from the earliest priority date by which a PCT applicant must enter individual countries (like India at **31 months** or EPO at **31 months**).
+
+---
+
+## 📋 Reference: Essential Indian Patent Forms (The Patents Rules, 2003)
 
 | Form | Purpose | When It Is Used |
 | :--- | :--- | :--- |
