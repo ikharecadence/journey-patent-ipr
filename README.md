@@ -63,4 +63,4 @@ Built ahead of my **Assessment Intern (Patents)** role at **StratJuris Law Partn
 * **United States (USPTO):** Omits reference numerals in claims; allows broader functional language; requires an **IDS (Information Disclosure Statement)** for prior art.
 * **Europe (EPO) & PCT:** Requires **two-part claims** (*"characterized in that..."*) under Rule 43(1) EPC; PCT International Search Reports tag prior art as **`X`** (blocks alone), **`Y`** (blocks when combined), or **`A`** (background).
 
-Journey to Patents & IPR, Ishan A Khare
+Journey: Patents & IPR | Ishan A Khare | Focused Study {R&A}
