@@ -46,7 +46,9 @@ Built ahead of my internship role at a law firm, as a robotics & automation engi
 | **Form 4** | Request for Extension of Time | Extends statutory deadlines (e.g., extending a **6-month FER reply** by up to 3 months). |
 | **Form 5** | Declaration as to Inventorship | Filed with a Complete Specification (or within 1 month) to formally name all inventors. |
 | **Form 9** | Request for Early Publication | Publishes the application within ~1 month instead of the standard 18-month window. |
+| **Form 14** | Notice of Opposition (Post-Grant Actions) | Opposes substantive post-grant amendments (Sec 57), patent restoration (Sec 61), surrender (Sec 63), compulsory licences (Sec 87), or clerical corrections (Sec 78). |
 | **Form 18** | Request for Examination (RFE) | Must be filed within **31 months** from priority date to trigger examination. |
+| **Form 24** | Application for Review / Setting Aside Order | Filed within **1 month** of a Controller's decision (extendable by 1 month via Form 4) to request a review or set aside an *ex-parte* order (Sec 77(1)(f)–(g)). |
 | **Form 26** | Power of Attorney (PA / GPA) | Authorizes the patent firm to act before the Indian Patent Office on the client's behalf. |
 | **Form 27** | Statement of Working of Patent | Filed periodically after grant to declare commercial working of the patent in India. |
 
