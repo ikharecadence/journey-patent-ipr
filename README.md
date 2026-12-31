@@ -1,6 +1,8 @@
 # Journey: Patent & IPR (Robotics & Automation)
 
-Hi, this is my structured, hands-on patent study repository covering **12 real patent specifications** across **India (IPO)**, the **United States (USPTO)**, **Europe (EPO)**, and **International (PCT)** jurisdictions—focused on **Robotics, PLC Automation, Digital Twins, and Precision Fluid Dispensing**. Will be posting some casual resources with this journey, non-structured collection & maybe just a short log entry.
+Hi, this is my structured, hands-on patent study repository covering **12 real patent specifications** across **India (IPO)**, the **United States (USPTO)**, **Europe (EPO)**, and **International (PCT)** jurisdictions. It is focused on **Robotics, PLC Automation, Digital Twins, and Precision Fluid Dispensing**. 
+
+I am willing to post some casual resources with this journey, non-structured collection & maybe just a short log entry.
 
 Built ahead of my internship role at a law firm, as a robotics & automation engineer, in a fresh techno-legal experience.
 
